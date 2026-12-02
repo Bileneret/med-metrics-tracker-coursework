@@ -1,0 +1,60 @@
+*.iml
+.gradle/
+.idea/
+.DS_Store
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+build/
+app/build/
+.kotlin/
+
+# Firebase client config stays local. Use app/google-services.json.example as a template.
+google-services.json
+app/google-services.json
+
+# Security and local dumps
+*.db
+*.db-shm
+*.db-wal
+view.xml
+hs_err_pid*.log
+replay_pid*.log
+*.log
+.serena/
+graphify-out/
+
+# Firebase CLI and admin credentials
+.firebase/
+*firebase-adminsdk*.json
+service-account*.json
+cycletracker-*-*.json
+*.pem
+*.p12
+.env
+.env.*
+
+# Internal materials, not part of the public demo
+action_plan_fixes.md
+cycletracker.md
+диплом_опис.md
+Описание.txt
+docs/ARCHITECTURE.md
+docs/FEATURES.md
+docs/MARKET_AND_VALUATION.md
+docs/RUNBOOK.md
+docs/bugs/
+docs/coursework/
+docs/public_ua/
+docs/screenshots/*.png
+docs/screenshots/README.md
+logs/
+scripts/
+firestore.rules
+firebase.json
+.firebaserc
+functions/
+
+# Obsolete instrumented test for features removed from the demo (Glance widget, backup import)
+app/src/androidTest/java/com/bileneret/cycletracker/verification/EmulatorRuntimeVerificationTest.kt

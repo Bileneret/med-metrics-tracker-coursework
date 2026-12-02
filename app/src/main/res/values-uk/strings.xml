@@ -1,0 +1,238 @@
+<resources>
+    <string name="app_name">Med Metrics Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Дашборд</string>
+    <string name="nav_daily_entry">Щоденник</string>
+
+    <!-- Cycle Phases -->
+    <string name="phase_menstrual">Менструальна фаза</string>
+    <string name="phase_follicular">Фолікулярна фаза</string>
+    <string name="phase_ovulatory">Овуляторне вікно</string>
+    <string name="phase_luteal">Лютеїнова фаза (ПМС)</string>
+    <string name="phase_delayed">Затримка циклу</string>
+    <string name="phase_hormonal_protection">Гормональний захист</string>
+    <string name="phase_withdrawal_bleeding">Кровотеча відміни</string>
+
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">Дашборд циклу</string>
+    <string name="partner_connected">Партнера під\'єднано</string>
+    <string name="cycle_day_format">День %1$d</string>
+    <string name="current_cycle_label">Поточний цикл</string>
+    <string name="days_until_next_format">Залишилося днів: %1$d</string>
+    <string name="next_period_prediction">Прогноз наступної менструації</string>
+    <string name="ovulation_predicted">Очікувана овуляція</string>
+    <string name="fertility_window_title">Фертильне вікно</string>
+    <string name="fertility_range_format">%1$s – %2$s</string>
+    <string name="avg_cycle_length">Середній цикл: %1$.1f дн.</string>
+    <string name="irregular_cycle_notice">Виявлено нерегулярний ритм (вплив нічних чергувань і змін)</string>
+    <string name="calendar_view_title">Календар на місяць</string>
+    <string name="legend_period">Менструація</string>
+    <string name="legend_fertile">Фертильне вікно</string>
+    <string name="legend_ovulation">День овуляції</string>
+    <string name="empty_data_title">Немає записів циклу</string>
+    <string name="empty_data_desc">Відзначте перший день менструації, щоб почати розрахунки та прогнози.</string>
+    <string name="couple_id_prompt">ID пари: %1$s</string>
+
+    <string-array name="calendar_weekdays">
+        <item>Пн</item>
+        <item>Вт</item>
+        <item>Ср</item>
+        <item>Чт</item>
+        <item>Пт</item>
+        <item>Сб</item>
+        <item>Нд</item>
+    </string-array>
+
+    <!-- Daily Entry Screen -->
+    <string name="entry_screen_title">Щоденник самопочуття</string>
+    <string name="selected_date_label">Дата</string>
+    <string name="today_label">Сьогодні</string>
+
+    <!-- Period Toggle -->
+    <string name="period_status_title">Менструація</string>
+    <string name="period_active">День менструації (кровотеча)</string>
+    <string name="period_inactive">Кровотечі немає</string>
+    <string name="period_toggle_button_on">Позначено день менструації</string>
+    <string name="period_toggle_button_off">Не день менструації</string>
+
+    <!-- Water Tracker -->
+    <string name="water_tracker_title">Облік води</string>
+    <string name="water_glasses_unit">%1$d склянок</string>
+    <string name="water_glasses_target">Ціль: 8 склянок (≈2,0 л)</string>
+
+    <!-- Pill Tracker -->
+    <string name="pill_tracker_title">Ліки / вітаміни</string>
+    <string name="pill_taken_yes">Прийнято сьогодні</string>
+    <string name="pill_taken_no">Ще не прийнято</string>
+
+    <!-- Well-being & Pain Emoji Scale (0..5) adapted for surgical shift work -->
+    <string name="symptom_scale_title">Самопочуття й втома від змін (0–5)</string>
+    <string name="symptom_scale_subtitle">Оцініть фізичне навантаження, біль у спині, втому в ногах або менструальні спазми</string>
+    <string name="symptom_great">0 • Чудове самопочуття, високий рівень енергії, болю немає</string>
+    <string name="symptom_mild_fatigue">1 • Легка втома, незначне фізичне стомлення</string>
+    <string name="symptom_shift_tired">2 • Втома після зміни, важкість у ногах після тривалої роботи стоячи</string>
+    <string name="symptom_heavy_ache">3 • Напруга в попереку, ниючий біль у ногах після перев\'язувальної, помірні спазми</string>
+    <string name="symptom_exhaustion">4 • Сильне виснаження після виснажливої зміни, інтенсивний біль у спині та тазу</string>
+    <string name="symptom_critical_overload">5 • Критичне виснаження й гострий біль, повне фізичне перевантаження, потрібен постільний режим</string>
+
+    <!-- Notes & Actions -->
+    <string name="notes_title">Примітки та спостереження</string>
+    <string name="notes_hint">Деталі зміни, настрій, години операцій, фізична втома...</string>
+    <string name="save_entry_button">Зберегти запис</string>
+    <string name="saving_entry_button">Збереження...</string>
+    <string name="entry_saved_success">Успішно збережено в хмарі!</string>
+    <string name="partner_notified_banner">📢 Партнера сповіщено push-повідомленням: початок циклу підтверджено!</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_app_title">Med Metrics Tracker</string>
+    <string name="auth_app_subtitle">Приватний трекер циклу для двох</string>
+    <string name="tab_sign_in">Вхід</string>
+    <string name="tab_sign_up">Реєстрація</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Пароль</string>
+    <string name="btn_sign_in">Увійти</string>
+    <string name="btn_sign_up">Створити акаунт</string>
+    <string name="btn_sign_in_google">Увійти через Google</string>
+    <string name="or_divider">або</string>
+    <string name="error_empty_fields">Заповніть Email і пароль</string>
+    <string name="error_short_password">Пароль має містити щонайменше 6 символів</string>
+
+    <!-- Navigation Drawer -->
+    <string name="drawer_settings">Налаштування</string>
+    <string name="drawer_account">Керування акаунтом</string>
+    <string name="drawer_sign_out">Вийти</string>
+
+    <!-- Onboarding & Roles -->
+    <string name="onboarding_title">Налаштування профілю</string>
+    <string name="role_selection_title">Оберіть свою роль</string>
+    <string name="role_selection_subtitle">Обрану роль не можна буде змінити згодом</string>
+    <string name="role_girl_title">Я дівчина 🌸</string>
+    <string name="role_girl_desc">Веду записи циклу, відстежую фази, симптоми та воду</string>
+    <string name="role_guy_title">Я хлопець 🛡️</string>
+    <string name="role_guy_desc">Спостерігач: бачу фази партнерки, календар циклу та поради</string>
+    <string name="role_warning">⚠️ Важливо: ця роль є остаточною, змінити її згодом неможливо.</string>
+    <string name="profile_info_title">Ваш профіль</string>
+    <string name="first_name_label">Ім\'я *</string>
+    <string name="last_name_label">Прізвище (необов\'язково)</string>
+    <string name="age_label">Вік *</string>
+    <string name="birth_date_label">Дата народження (ДД.ММ.РРРР)</string>
+    <string name="change_avatar">Змінити фото</string>
+    <string name="btn_continue">Продовжити</string>
+    <string name="girl_code_title">Ваш код зв\'язування</string>
+    <string name="girl_code_subtitle">Передайте цей 6-значний код партнеру, щоб зв\'язати акаунти</string>
+    <string name="btn_copy_code">Копіювати код</string>
+    <string name="code_copied_toast">Код скопійовано до буфера обміну!</string>
+    <string name="btn_enter_past_cycles">Ввести минулі цикли вручну</string>
+    <string name="btn_import_data">Імпортувати дані з файлу</string>
+    <string name="badge_soon">НЕЗАБАРОМ</string>
+    <string name="guy_code_title">Зв\'язування з партнеркою</string>
+    <string name="guy_code_subtitle">Введіть 6-значний код запрошення від партнерки</string>
+    <string name="invite_code_label">6-значний код</string>
+    <string name="btn_connect">Зв\'язати</string>
+    <string name="btn_unlink_pair">Розірвати зв\'язок із партнером</string>
+    <string name="unlink_confirm_title">Розірвати зв\'язок із партнером?</string>
+    <string name="unlink_confirm_desc">Це скине синхронізацію для обох і створить новий код запрошення для дівчини.</string>
+    <string name="btn_confirm">Підтвердити</string>
+    <string name="btn_cancel">Скасувати</string>
+    <string name="partner_status_connected">🟢 Партнера під\'єднано</string>
+    <string name="partner_status_waiting">⏳ Очікуємо під\'єднання партнера</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_sign_out_short">Вийти</string>
+    <string name="btn_delete_account">Видалити акаунт</string>
+    <string name="delete_account_confirm_title">Видалити акаунт?</string>
+    <string name="delete_account_confirm_desc">Ваш акаунт і всі пов\'язані дані буде остаточно видалено. Цю дію неможливо скасувати.</string>
+    <string name="btn_delete">Видалити</string>
+    <string name="dashboard_girl_code_banner">Код партнера: %1$s</string>
+    <string name="btn_close">Закрити</string>
+
+    <!-- Quick Notes & Flo Redesign -->
+    <string name="quick_notes_title">Швидкі нотатки</string>
+    <string name="quick_notes_past_day_notice">Редагування минулого дня • Доступні лічильники й симптоми</string>
+    <string name="mood_title">Настрій</string>
+    <string name="energy_title">Енергія</string>
+    <string name="counters_title">Щоденні лічильники</string>
+    <string name="water_label">Вода</string>
+    <string name="coffee_label">Кава</string>
+    <string name="pills_label">Таблетки</string>
+    <string name="symptoms_title">Симптоми</string>
+    <string name="quick_tags_title">Швидкі події</string>
+    <string name="note_label">Нотатка</string>
+    <string name="note_hint">Деталі, відчуття, переживання...</string>
+    <string name="save_button">Зберегти</string>
+    <string name="day_history_title">Історія дня</string>
+    <string name="empty_history_text">Записів за цей день ще немає</string>
+    <string name="retroactive_entry_badge">Записано %1$s</string>
+    <string name="btn_mark_period_start">Позначити початок</string>
+    <string name="marked_as_period">Позначено як менструацію</string>
+    <string name="jump_to_today">Перейти до сьогодні</string>
+    <string name="calendar_legend_title">Легенда календаря</string>
+    <string name="app_protection_switch">Захист застосунку (відбиток / Face ID / PIN)</string>
+    <string name="app_lock_title">Med Metrics Tracker заблоковано</string>
+    <string name="app_lock_desc">Підтвердьте особу, щоб отримати доступ до особистих даних</string>
+    <string name="app_lock_btn">Розблокувати</string>
+    <string name="support_sent_badge">Надіслано партнеру!</string>
+    <string name="partner_wellbeing_today">Самопочуття партнера сьогодні</string>
+    <string name="partner_support_panel">Панель підтримки</string>
+    <string name="btn_support_feedback">Відповісти: Дякую ❤️</string>
+    <string name="audit_timestamp_format">Записано %1$s о %2$s</string>
+    <string name="future_date_notice">Майбутня дата • Введення недоступне</string>
+    <string name="sync_failed_badge">Помилки синхронізації: %1$d</string>
+    <string name="sync_error_dialog_title">Синхронізація даних</string>
+    <string name="sync_error_dialog_desc">Не вдалося вивантажити %1$d змін на сервер через помилку мережі.</string>
+    <string name="btn_sync_retry">Повторити синхронізацію</string>
+    <string name="privacy_section_title">Приватність пари</string>
+    <string name="privacy_share_phase">Ділитися фазою циклу</string>
+    <string name="privacy_share_energy">Ділитися рівнем енергії</string>
+    <string name="privacy_share_pain">Ділитися рівнем болю</string>
+    <string name="privacy_share_pills">Ділитися даними про ліки</string>
+    <string name="privacy_share_symptoms">Ділитися детальними симптомами</string>
+    <string name="privacy_share_notes">Ділитися особистими нотатками</string>
+    <string name="privacy_emergency_mute">Режим тиші на 24 години</string>
+    <string name="privacy_emergency_mute_active">Режим тиші активний (до %1$s)</string>
+    <string name="privacy_emergency_mute_desc">Партнер тимчасово не бачить оновлень стану</string>
+    <string name="partner_hidden_by_privacy">Приховано налаштуваннями приватності</string>
+    <string name="partner_emergency_mute_banner">Партнерка ввімкнула режим тиші</string>
+    <string name="support_action_food">Замовити їжу 🍕</string>
+    <string name="support_action_tea">Заварити чай ☕</string>
+    <string name="support_action_hug">Міцно обійняти 🤗</string>
+    <string name="support_action_massage">Зробити масаж 💆‍♂️</string>
+    <string name="support_action_medicine">Купити ліки 💊</string>
+    <string name="support_action_dinner">Приготувати вечерю 🍲</string>
+    <string name="support_action_rest">Дати відпочити 🛋️</string>
+    <string name="support_action_pickup">Зустріти з роботи 🚗</string>
+    <string name="support_action_note">Тепле слово 💌</string>
+    <string name="support_action_note_hint">Коротка нотатка (до 80 символів)...</string>
+    <string name="support_reply_better">Вже краще 🌸</string>
+    <string name="support_reply_sleepy">Хочу спати 😴</string>
+    <string name="support_reply_sweet">Купи солоденького 🍫</string>
+    <string name="support_reply_thanks">Дякую ❤️</string>
+    <string name="support_send_action">Надіслати турботу</string>
+    <string name="legend_selected">Вибрано</string>
+    <string name="pcos_mode_title">Режим СПКЯ / нерегулярного циклу</string>
+    <string name="pcos_mode_desc">Вимикає сигнали про затримку та адаптує прогноз до індивідуальних коливань циклу</string>
+    <string name="pcos_delayed_status">Очікуємо овуляцію • Ваш особистий ритм 🌸</string>
+    <string name="ovulation_confirmed_badge">Овуляцію підтверджено біомаркерами ✨</string>
+    <string name="fertility_prob_very_low">Низька</string>
+    <string name="fertility_prob_low">Низька</string>
+    <string name="fertility_prob_medium">Середня</string>
+    <string name="fertility_prob_high">Висока</string>
+    <string name="fertility_prob_peak">Пік овуляції ✨</string>
+    <string name="btn_export_medical_report">Медичний звіт для гінеколога (PDF)</string>
+    <string name="medical_report_title">Клінічний звіт для лікаря</string>
+    <string name="medical_report_desc">Формує стандартизований звіт за формою ACOG з історією циклів, картою болю та реєстром ліків.</string>
+    <string name="report_period_3m">Останні 3 місяці</string>
+    <string name="report_period_6m">Останні 6 місяців</string>
+    <string name="report_period_12m">Весь рік (12 місяців)</string>
+    <string name="btn_generate_pdf">Сформувати й поділитися PDF</string>
+    <string name="report_generating">Формування звіту...</string>
+    <string name="widget_description">Віджет трекера: поточна фаза, номер дня та швидкий облік води</string>
+    <string name="health_connect_title">Google Health Connect</string>
+    <string name="health_connect_desc">Двостороння синхронізація кроків, сну, БТТ і циклу з Android Health</string>
+    <string name="health_connect_status_connected">Під\'єднано 🟢</string>
+    <string name="health_connect_status_not_connected">Потрібен доступ ⚙️</string>
+    <string name="health_connect_status_unavailable">Недоступно на цьому пристрої</string>
+    <string name="health_connect_btn_connect">Під\'єднати та надати доступ</string>
+    <string name="health_connect_btn_sync">Синхронізувати зараз</string>
+    <string name="health_connect_synced_toast">Дані Health Connect синхронізовано!</string>
+</resources>

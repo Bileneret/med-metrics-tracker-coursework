@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- PDF-звіти лежать строго в cache/reports/, а не в усьому cache. -->
+    <cache-path name="reports" path="reports/" />
+    <!-- B9-24 / D1: надаємо інсталятору лише виділений каталог Download/ota/, а не весь Download.
+         Шлях ЗОБОВ'ЯЗАНИЙ бути каталогом із завершальним «/»: FileProvider не вміє root на файл
+         (IllegalArgumentException: Failed to find configured root). -->
+    <external-files-path name="update_apk" path="Download/ota/" />
+</paths>

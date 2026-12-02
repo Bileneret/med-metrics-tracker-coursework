@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "123456789012",
+    "project_id": "cycletracker-example",
+    "storage_bucket": "cycletracker-example.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789012:android:0000000000000000000000",
+        "android_client_info": {
+          "package_name": "com.bileneret.cycletracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "123456789012-dummyclientidforopensourceexample.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bileneret.cycletracker",
+            "certificate_hash": "0000000000000000000000000000000000000000"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDummyKeyForOpenSourceTemplate_00000"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

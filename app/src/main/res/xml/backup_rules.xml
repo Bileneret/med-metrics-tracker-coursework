@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Профіль користувача: незашифрована legacy-копія та зашифрована (ключі KeyStore не переносяться) -->
+    <exclude domain="sharedpref" path="cycle_tracker_persistent_users.xml"/>
+    <exclude domain="sharedpref" path="cycle_tracker_persistent_users_enc.xml"/>
+    <!-- SET-02: медичні налаштування, сесія та FCM-токен не повинні потрапляти в Google Drive backup -->
+    <exclude domain="sharedpref" path="cycle_tracker_prefs.xml"/>
+    <exclude domain="sharedpref" path="cycle_tracker_beacon_cache.xml"/>
+    <exclude domain="sharedpref" path="tracker_prefs.xml"/>
+    <!-- DataStore з медичними й клінічними ключами (custom_symptoms, PCOS, КОК, пара) -->
+    <exclude domain="file" path="datastore/cycle_tracker_settings.preferences_pb"/>
+    <!-- Повний щоденник циклу (нотатки, інтимність, симптоми) -->
+    <exclude domain="database" path="cycle_tracker.db"/>
+    <exclude domain="database" path="cycle_tracker.db-shm"/>
+    <exclude domain="database" path="cycle_tracker.db-wal"/>
+</full-backup-content>
